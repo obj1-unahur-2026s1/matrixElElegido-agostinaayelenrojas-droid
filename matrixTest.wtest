@@ -1,9 +1,7 @@
+import matrix.*
 
-
-describe "group of tests " {
-
-  test "test 01" {
-    assert.equals(100, 50+50)
-  }
-
+describe "Tests de la nave Matrix" {
+    test "trinity siempre tiene vitalidad 0" {
+        assert.equals(0, trinity.vitalidad())
+    }
 }
